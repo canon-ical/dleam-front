@@ -1,0 +1,1 @@
+{"message":"cannot execute CREATE TABLE in a read-only transaction","code":"25006","detail":null,"hint":null,"position":null,"internalPosition":null,"internalQuery":null,"severity":"ERROR","where":null,"table":null,"column":null,"schema":null,"dataType":null,"constraint":null,"file":"utility.c","line":"412","routine":"PreventCommandIfReadOnly","neon:retryable":false}

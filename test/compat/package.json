@@ -1,0 +1,11 @@
+{
+  "name": "dleam-front-compat",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "neon-1.1.0": "npm:@neondatabase/serverless@1.1.0",
+    "neon-1.0.2": "npm:@neondatabase/serverless@1.0.2",
+    "kysely": "0.28.2",
+    "ws": "8.18.0"
+  }
+}

@@ -1,0 +1,6 @@
+build/
+.ci/
+node_modules/
+# eunit の dleam_screen_test が TMPDIR の無い時に置く作業の dir
+/dleam_screen_test/
+/dleam_screen_check_cap/

@@ -1,0 +1,16 @@
+name = "dleam_front"
+version = "0.1.0"
+target = "erlang"
+description = "Dleam の前段:Neon の /sql と同じ口で受け、1 要求 = 1 プロセスで Postgres に流す"
+
+[dependencies]
+gleam_stdlib = ">= 0.60.0 and < 2.0.0"
+gleam_erlang = ">= 1.0.0 and < 2.0.0"
+gleam_http = ">= 4.0.0 and < 5.0.0"
+gleam_json = ">= 3.0.0 and < 4.0.0"
+mist = ">= 6.0.0 and < 7.0.0"
+epgsql = ">= 4.8.0 and < 5.0.0"
+logging = ">= 1.3.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

@@ -1,0 +1,1 @@
+{"message":"relation \"no_such_table\" does not exist","code":"42P01","detail":null,"hint":null,"position":"15","internalPosition":null,"internalQuery":null,"severity":"ERROR","where":null,"table":null,"column":null,"schema":null,"dataType":null,"constraint":null,"file":"parse_relation.c","line":"1498","routine":"parserOpenTable","neon:retryable":false}

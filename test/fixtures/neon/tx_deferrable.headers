@@ -1,0 +1,10 @@
+HTTP/2 200 
+content-type: application/json
+neon-batch-read-only: true
+neon-batch-deferrable: true
+neon-batch-isolation-level: Serializable
+access-control-allow-origin: *
+neon-request-id: 36722e4f-2408-49fa-9267-93d87124399e
+date: Mon, 12 Oct 2026 18:50:19 GMT
+content-length: 207
+

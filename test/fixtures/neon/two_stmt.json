@@ -1,0 +1,1 @@
+{"message":"cannot insert multiple commands into a prepared statement","code":"42601","detail":null,"hint":null,"position":null,"internalPosition":null,"internalQuery":null,"severity":"ERROR","where":null,"table":null,"column":null,"schema":null,"dataType":null,"constraint":null,"file":"postgres.c","line":"1475","routine":"exec_parse_message","neon:retryable":false}
